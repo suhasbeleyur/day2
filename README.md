@@ -1,0 +1,1 @@
+this is a simple todo app that is built using html css and js with primary focus being DOM manipulation
